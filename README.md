@@ -215,6 +215,7 @@ Prompt-director and video `SKILL.md` packs. Keep the **discipline** (locks, dens
 | --- | --- | --- |
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | production | Official programmatic-video skills |
 | [black-forest-labs/skills](https://github.com/black-forest-labs/skills) | production | Official FLUX stills |
+| [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin) | production | Official Kling AI video, image, storyboard & motion skills (MIT; OAuth MCP spend-gated) |
 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | beta | 14-skill video pack with `plan.json` workflows |
 | [smixs/visual-skills](https://github.com/smixs/visual-skills) | production | Image + video toolkit; Hermes-compatible |
 | [Gregory-Esman/ai-film-pipeline](https://github.com/Gregory-Esman/ai-film-pipeline) | production | Film OS: director + worldbuilder + video QA |
