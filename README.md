@@ -183,6 +183,7 @@ These install on Hermes **and** often Claude Code / Cursor / OpenClaw / Codex.
 | [longbridge/skills](https://github.com/longbridge/skills) | production | Markets / portfolio skills (multi-region) |
 | [DougTrajano/pydantic-ai-skills](https://github.com/DougTrajano/pydantic-ai-skills) | production | Type-safe Pydantic AI + agentskills.io |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | production | Design system + media skills; Hermes via ACP |
+| [Kunavo Agent Skill](https://github.com/cooldk/kunavo-claude-plugin/tree/main/skills/kunavo) | unverified | One experimental `SKILL.md` for catalog-first model selection, submit-once/poll media jobs, and per-key usage through Kunavo MCP or curl. MIT (skill); the hosted API requires your own key and prepaid balance. Prompts go to the hosted service; source images can be uploaded to public URLs. Not run end to end in Hermes. Disclosure: I maintain Kunavo; AI-assisted submission. |
 | [runapi-ai/cli-skill](https://github.com/runapi-ai/cli-skill) | beta | Run AI image, video, music/audio, and model API jobs from CLI-capable agents |
 | [Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | beta | 14-skill video-production pack with editable `plan.json` workflows and source-installable CLI/MCP tooling |
 | [sisodiabhumca/agent-skills](https://github.com/sisodiabhumca/agent-skills) | production | Vendor-neutral CRM, invoice, analytics, and ops skills |
