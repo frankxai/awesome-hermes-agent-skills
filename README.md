@@ -265,6 +265,7 @@ Not pure `SKILL.md` packs, but skill operators use them constantly:
 | [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | Fleet dispatch + cost |
 | [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace) | Session audit skill companion |
 | [fkiene/llmtrim](https://github.com/fkiene/llmtrim) | Trim tool schemas before model calls |
+| [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Static pre-install scanner for `SKILL.md` folders (`npx ironheights scan <dir>`, or `ironheights mcp` for agents); rule-based, pre-1.0, Apache-2.0 · `unverified` |
 | [awesome-hermes-agents](https://github.com/frankxai/awesome-hermes-agents) | Full agents/UI/deploy list |
 
 ---
