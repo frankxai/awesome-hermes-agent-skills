@@ -233,6 +233,7 @@ Spoke: [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-
 | [bbolinger/snapmaker-u1-toolkit](https://github.com/bbolinger/snapmaker-u1-toolkit) | 3D printer automation |
 | [currentslab/news-api-skills](https://github.com/currentslab/news-api-skills) | News search/read skills |
 | [internet-court/internet-court-skill](https://github.com/internet-court/internet-court-skill) | Agent commerce / escrow patterns |
+| [IMBAwallet/agent-mcp — `imba-agent`](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) | Prepaid agent commerce (virtual Visa/MC, 150+ country eSIMs, 20,000+ gift cards); MIT, `unverified` — safety note: keyless read-only docs MCP + strictly prepaid Ed25519 spend scope with zero crypto-withdrawal endpoints |
 | [longsizhuo/openInvest](https://github.com/longsizhuo/openInvest) | Investment research (not advice) |
 | [avansaber/erpclaw](https://github.com/avansaber/erpclaw) | ERP + agent action layer |
 | [wordbricks skills / onequery-cli](https://github.com/wordbricks/skills/tree/main/skills/onequery-cli) | Governed read-only SQL for agents |
