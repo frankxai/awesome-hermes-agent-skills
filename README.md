@@ -265,6 +265,7 @@ Not pure `SKILL.md` packs, but skill operators use them constantly:
 | [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | Fleet dispatch + cost |
 | [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace) | Session audit skill companion |
 | [fkiene/llmtrim](https://github.com/fkiene/llmtrim) | Trim tool schemas before model calls |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | Multi-agent work coordination (121,046★, GitHub returned `NOASSERTION` for its license on 2026-12-11). Review its current license, scope credentials, and keep every external action behind explicit human approval. |
 | [awesome-hermes-agents](https://github.com/frankxai/awesome-hermes-agents) | Full agents/UI/deploy list |
 
 ---
