@@ -118,3 +118,4 @@ Is the learning portable without Frank secrets?
 - frank-overlay for claude-code leaf rebase  
 - Funnel doc + weekly cron already scheduled  
 - Learning: never push FrankX branches that inherited `.asph-wip` multi-100MB patches — branch from origin/main with pathspec commits only  
+- 2026-12-11 — Weekly review: scope Curator checks to an explicit profile home; no transition or installed candidate permits no stub/absorb claim, and a foreign active operations claim must never be adopted—use a separate branch/claim for a profile-labelled log entry.
