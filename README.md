@@ -159,6 +159,7 @@ Prefer the project's own README for exact install (`hermes skills install …`, 
 | [beiyuii/personal-api-skill](https://github.com/beiyuii/personal-api-skill) | experimental | Obsidian vault → identity layer for agents |
 | [Andrew-Girgis/microsoft-workspace-skill](https://github.com/Andrew-Girgis/microsoft-workspace-skill) | beta | Outlook / M365 Graph email+calendar skill |
 | [ybbms777/deepseek-pricing-panel](https://github.com/ybbms777/deepseek-pricing-panel) | beta | DeepSeek API peak/off-peak window: SKILL.md + zero-dep CLI (exit 0 off-peak / 3 peak) for scheduling batch jobs |
+| [tubeagentkit/youtube-transcript-hermes-plugin](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) | beta | YouTube transcripts, search, channels and playlists via a remote MCP server, plus 4 skills (fetch-transcript, search-youtube, summarize-video, channel-playlist-research). `hermes plugins install tubeagentkit/youtube-transcript-hermes-plugin`. Config and Markdown only, read-only tools, needs a GetYouTubeTranscript API key |
 
 ---
 
