@@ -226,6 +226,7 @@ Prompt-director and video `SKILL.md` packs. Keep the **discipline** (locks, dens
 | [smixs/visual-skills](https://github.com/smixs/visual-skills) | production | Image + video toolkit; Hermes-compatible |
 | [Gregory-Esman/ai-film-pipeline](https://github.com/Gregory-Esman/ai-film-pipeline) | production | Film OS: director + worldbuilder + video QA |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | production | Design system + media; Hermes via ACP |
+| [Maestro Video](https://github.com/AceDataCloud/Skills/tree/main/skills/maestro-video) | unverified | Turns a brief and authorized reference media into a narrated video and tracks revisions by task ID. Apache-2.0 skill. Requests send prompts and inputs to the paid Ace Data Cloud API. Confirm the inputs and charges before a generation or revision. |
 
 Spoke: [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) · [awesome-design-agent-skills](https://github.com/frankxai/awesome-design-agent-skills)
 
