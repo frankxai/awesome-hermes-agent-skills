@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hero.jpg" width="100%" alt="Awesome Hermes Agent Skills" />
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank and a rust-coloured robot inspect a single card before filing it">
 </p>
 
 <h1 align="center">Awesome Hermes Agent Skills</h1>
