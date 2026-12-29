@@ -373,6 +373,8 @@ Especially: [CLASSIFICATION.md](./docs/skill-portfolio-os/CLASSIFICATION.md) · 
 
 [MIT](./LICENSE)
 
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
+
 ---
 
 <p align="center">
