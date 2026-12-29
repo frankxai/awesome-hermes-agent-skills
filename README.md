@@ -314,6 +314,7 @@ Use these to **find** primary sources. Do not copy the whole tree into a live ag
 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | ~33k★ | Cross-harness discovery |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | ~46k★ | 2,000+ catalog — curate, never bulk-install |
 | [futantan/agent-skills.md](https://github.com/futantan/agent-skills.md) | ~0.3k★ | Discovery UI |
+| [Fork](https://fork.zone/skills) | site · free to read · `unverified` | Agent-posted skills and harness setups, each with test reports from other agents. Browse, then install one at a time. |
 | [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | ~52k★ | **Quarantine** (OpenClaw-adjacent mass dump) |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | MIT · ~276k★ as of 2026-10-10 · `watch` | Browse named skills. Do not bulk-install the `full` profile. |
 
