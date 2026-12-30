@@ -17,10 +17,10 @@
 ---
 
 > Independent curation. **Not** official Nous Research.  
-> Official skill docs: [Skills](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills) · [Creating skills](https://hermes-agent.nousresearch.com/docs/developer-guide/creating-skills) · [agentskills.io](https://agentskills.io)
+> Official skill docs: [Skills](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills) ┬À [Creating skills](https://hermes-agent.nousresearch.com/docs/developer-guide/creating-skills) ┬À [agentskills.io](https://agentskills.io)
 
 **This is an awesome list of the web**, not a marketing page for our packs.  
-[0xNyk](https://github.com/0xNyk/awesome-hermes-agent) and [VoltAgent](https://github.com/VoltAgent/awesome-agent-skills) are **directories** — start there to browse, not to install. This list is the **start set**: five named workflows, then [SkillSpector](https://github.com/NVIDIA/SkillSpector), then one install. Ninety seconds: [GETTING_STARTED.md](./GETTING_STARTED.md). Agents: [`docs/earned.json`](./docs/earned.json). Always-do: [`docs/LIST-CONTRACT.md`](./docs/LIST-CONTRACT.md).
+[0xNyk](https://github.com/0xNyk/awesome-hermes-agent) and [VoltAgent](https://github.com/VoltAgent/awesome-agent-skills) are **directories** ÔÇö start there to browse, not to install. This list is the **start set**: five named workflows, then [SkillSpector](https://github.com/NVIDIA/SkillSpector), then one install. Ninety seconds: [GETTING_STARTED.md](./GETTING_STARTED.md). Agents: [`docs/earned.json`](./docs/earned.json). Always-do: [`docs/LIST-CONTRACT.md`](./docs/LIST-CONTRACT.md).
 
 FrankX free packs are listed last under [Maintained in this repo](#maintained-in-this-repo-optional).
 
@@ -33,18 +33,18 @@ FrankX free packs are listed last under [Maintained in this repo](#maintained-in
 
 | Pack | Job | Pulse 2026-08-30 |
 | --- | --- | --- |
-| [agentskills/agentskills](https://github.com/agentskills/agentskills) | Portable `SKILL.md` spec | Apache-2.0 · `reviewed` |
-| [anthropics/skills](https://github.com/anthropics/skills) | Official examples — install **named** skills | `reviewed` |
-| [obra/superpowers](https://github.com/obra/superpowers) | TDD, debug, review, shipping | MIT · `reviewed` |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Product, design, eng, QA, browser | MIT · `reviewed` |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scan a skill before it runs | Apache-2.0 · `reviewed` |
+| [agentskills/agentskills](https://github.com/agentskills/agentskills) | Portable `SKILL.md` spec | Apache-2.0 ┬À `reviewed` |
+| [anthropics/skills](https://github.com/anthropics/skills) | Official examples ÔÇö install **named** skills | `reviewed` |
+| [obra/superpowers](https://github.com/obra/superpowers) | TDD, debug, review, shipping | MIT ┬À `reviewed` |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Product, design, eng, QA, browser | MIT ┬À `reviewed` |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scan a skill before it runs | Apache-2.0 ┬À `reviewed` |
 
-Full table and domain map: [`docs/EARNED-SKILLS.md`](./docs/EARNED-SKILLS.md) · safety: [`docs/QUALITY-AND-SAFETY.md`](./docs/QUALITY-AND-SAFETY.md) · same rows as JSON: [`docs/earned.json`](./docs/earned.json)
+Full table and domain map: [`docs/EARNED-SKILLS.md`](./docs/EARNED-SKILLS.md) ┬À safety: [`docs/QUALITY-AND-SAFETY.md`](./docs/QUALITY-AND-SAFETY.md) ┬À same rows as JSON: [`docs/earned.json`](./docs/earned.json)
 
-Directories (browse, do not bulk-install): [0xNyk](https://github.com/0xNyk/awesome-hermes-agent) · [VoltAgent](https://github.com/VoltAgent/awesome-agent-skills) · [ZeroPointRepo](https://github.com/ZeroPointRepo/awesome-hermes-skills)
+Directories (browse, do not bulk-install): [0xNyk](https://github.com/0xNyk/awesome-hermes-agent) ┬À [VoltAgent](https://github.com/VoltAgent/awesome-agent-skills) ┬À [ZeroPointRepo](https://github.com/ZeroPointRepo/awesome-hermes-skills)
 
-Maturity labels: **production** · **beta** · **experimental**  
-Review states: `reviewed` · `watch` · `unverified` · `unsafe`  
+Maturity labels: **production** ┬À **beta** ┬À **experimental**  
+Review states: `reviewed` ┬À `watch` ┬À `unverified` ┬À `unsafe`  
 Research pulse: **2026-08-30**
 
 ---
@@ -77,13 +77,13 @@ The compact table is at the top of this README. Full rationale: [`docs/EARNED-SK
 
 | Pack | Job | Pulse 2026-08-30 |
 | --- | --- | --- |
-| [agentskills/agentskills](https://github.com/agentskills/agentskills) | Portable `SKILL.md` spec | Apache-2.0 · ~24.9k★ · `reviewed` |
-| [anthropics/skills](https://github.com/anthropics/skills) | Official examples — install **named** skills | inspect license · ~173k★ · `reviewed` |
-| [obra/superpowers](https://github.com/obra/superpowers) | TDD, debug, review, shipping methodology | MIT · ~280k★ · `reviewed` |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Product, design, eng, QA, browser loops | MIT · ~130k★ · `reviewed` |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Production engineering skills | MIT · ~91k★ · `reviewed` |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scan a skill before it can run | Apache-2.0 · ~15k★ · `reviewed` |
-| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Plans that survive compaction | MIT · ~26k★ · `reviewed` |
+| [agentskills/agentskills](https://github.com/agentskills/agentskills) | Portable `SKILL.md` spec | Apache-2.0 ┬À ~24.9kÔÿà ┬À `reviewed` |
+| [anthropics/skills](https://github.com/anthropics/skills) | Official examples ÔÇö install **named** skills | inspect license ┬À ~173kÔÿà ┬À `reviewed` |
+| [obra/superpowers](https://github.com/obra/superpowers) | TDD, debug, review, shipping methodology | MIT ┬À ~280kÔÿà ┬À `reviewed` |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Product, design, eng, QA, browser loops | MIT ┬À ~130kÔÿà ┬À `reviewed` |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Production engineering skills | MIT ┬À ~91kÔÿà ┬À `reviewed` |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Scan a skill before it can run | Apache-2.0 ┬À ~15kÔÿà ┬À `reviewed` |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | Plans that survive compaction | MIT ┬À ~26kÔÿà ┬À `reviewed` |
 
 FrankX free packs (`todo-discipline`, `coding-agents-superpack`) are listed **last**.
 
@@ -97,7 +97,7 @@ Skills are becoming package managers for **behavior**. Read [QUALITY-AND-SAFETY.
 4. Install into a throwaway profile first.
 5. Human-gate money, deploys, credentials, and public posts.
 
-**Quarantine:** OpenClaw/ClawHub dumps, unsigned ZIP/S3 skill blobs, wallet/broadcast-tx packs without a dry-run + spend cap, and “install our 300–2,000 skills” operating systems.
+**Quarantine:** OpenClaw/ClawHub dumps, unsigned ZIP/S3 skill blobs, wallet/broadcast-tx packs without a dry-run + spend cap, and ÔÇ£install our 300ÔÇô2,000 skillsÔÇØ operating systems.
 
 ## How to install a skill
 
@@ -108,19 +108,19 @@ Skills are becoming package managers for **behavior**. Read [QUALITY-AND-SAFETY.
    - Profile-scoped skills may live under the profile home  
 3. New session / reload skills; invoke by skill name  
 
-Prefer the project's own README for exact install (`hermes skills install …`, `npx skills add …`, etc.). Do not `npx skills add` an entire 1,000-skill catalog into a production profile.
+Prefer the project's own README for exact install (`hermes skills install ÔÇª`, `npx skills add ÔÇª`, etc.). Do not `npx skills add` an entire 1,000-skill catalog into a production profile.
 
 ## Find skills by domain
 
 | Need | Go here |
 | --- | --- |
 | Coding agents / runtimes / MCP | [awesome-agent-operating-systems](https://github.com/frankxai/awesome-agent-operating-systems) |
-| Design / anti-slop UI | [awesome-design-agent-skills](https://github.com/frankxai/awesome-design-agent-skills) · [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) |
-| Motion / Remotion / video | [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) · [remotion-dev/skills](https://github.com/remotion-dev/skills) |
+| Design / anti-slop UI | [awesome-design-agent-skills](https://github.com/frankxai/awesome-design-agent-skills) ┬À [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) |
+| Motion / Remotion / video | [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) ┬À [remotion-dev/skills](https://github.com/remotion-dev/skills) |
 | Game engines | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) (router + **one** engine) |
 | Music | [awesome-music-agent-skills](https://github.com/frankxai/awesome-music-agent-skills) |
 | Payments (mandate before settle) | [awesome-payment-agent-skills](https://github.com/frankxai/awesome-payment-agent-skills) |
-| Wealth / investor **research** (not advice) | [awesome-wealth-agent-skills](https://github.com/frankxai/awesome-wealth-agent-skills) · [awesome-investor-agent-skills](https://github.com/frankxai/awesome-investor-agent-skills) |
+| Wealth / investor **research** (not advice) | [awesome-wealth-agent-skills](https://github.com/frankxai/awesome-wealth-agent-skills) ┬À [awesome-investor-agent-skills](https://github.com/frankxai/awesome-investor-agent-skills) |
 | Automation / MCP | [awesome-automation-agent-skills](https://github.com/frankxai/awesome-automation-agent-skills) |
 | Science | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) |
 | GitHub Copilot | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
@@ -132,8 +132,8 @@ Prefer the project's own README for exact install (`hermes skills install …`, 
 | Project | Maturity | Why |
 | --- | --- | --- |
 | [agentskills.io](https://agentskills.io) | production | Open skill standard used by Hermes + many harnesses |
-| [wondelai/skills](https://github.com/wondelai/skills) | production | Large multi-harness skills library (~1.6k★) — browse, install **named** skills |
-| [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | production | Independent directory — browse, do not bulk-install |
+| [wondelai/skills](https://github.com/wondelai/skills) | production | Large multi-harness skills library (~1.6kÔÿà) ÔÇö browse, install **named** skills |
+| [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | production | Independent directory ÔÇö browse, do not bulk-install |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) skills docs | production | Built-in skill system + curator loop |
 
 ---
@@ -151,12 +151,12 @@ Prefer the project's own README for exact install (`hermes skills install …`, 
 | [markoblogo/abvx-agent-skills](https://github.com/markoblogo/abvx-agent-skills) | production | Auditable coding skillpack (diffs, evidence, review) |
 | [Lethe044/hermes-incident-commander](https://github.com/Lethe044/hermes-incident-commander) | beta | SRE detect / heal / learn on Hermes primitives |
 | [Lethe044/hermes-life-os](https://github.com/Lethe044/hermes-life-os) | experimental | Personal OS + memory + cron patterns |
-| [Yonkoo11/hermes-dojo](https://github.com/Yonkoo11/hermes-dojo) | beta | Monitor weak skills → self-evolve → report |
+| [Yonkoo11/hermes-dojo](https://github.com/Yonkoo11/hermes-dojo) | beta | Monitor weak skills ÔåÆ self-evolve ÔåÆ report |
 | [Hmbown/Wizards-of-the-Ghosts](https://github.com/Hmbown/Wizards-of-the-Ghosts) | experimental | Fantasy-themed dev ops skill pack |
 | [Alexeyisme/hermes-spotify-skill](https://github.com/Alexeyisme/hermes-spotify-skill) | beta | Headless Linux / Pi Spotify control |
 | [adnw-vinc/hermes-nextcloud](https://github.com/adnw-vinc/hermes-nextcloud) | beta | Nextcloud files / notes / cal / contacts bridge |
 | [Lethe044/hermes-skill-marketplace](https://github.com/Lethe044/hermes-skill-marketplace) | experimental | Agent writes/tests/publishes skills |
-| [beiyuii/personal-api-skill](https://github.com/beiyuii/personal-api-skill) | experimental | Obsidian vault → identity layer for agents |
+| [beiyuii/personal-api-skill](https://github.com/beiyuii/personal-api-skill) | experimental | Obsidian vault ÔåÆ identity layer for agents |
 | [Andrew-Girgis/microsoft-workspace-skill](https://github.com/Andrew-Girgis/microsoft-workspace-skill) | beta | Outlook / M365 Graph email+calendar skill |
 | [ybbms777/deepseek-pricing-panel](https://github.com/ybbms777/deepseek-pricing-panel) | beta | DeepSeek API peak/off-peak window: SKILL.md + zero-dep CLI (exit 0 off-peak / 3 peak) for scheduling batch jobs |
 | [tubeagentkit/youtube-transcript-hermes-plugin](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) | beta | YouTube transcripts, search, channels and playlists via a remote MCP server, plus 4 skills (fetch-transcript, search-youtube, summarize-video, channel-playlist-research). `hermes plugins install tubeagentkit/youtube-transcript-hermes-plugin`. Config and Markdown only, read-only tools, needs a GetYouTubeTranscript API key |
@@ -195,7 +195,7 @@ These install on Hermes **and** often Claude Code / Cursor / OpenClaw / Codex.
 | [ReinaMacCredy/maestro](https://github.com/ReinaMacCredy/maestro) | beta | Skill orchestration with planning + tracking |
 | [armelhbobdad/bmad-module-skill-forge](https://github.com/armelhbobdad/bmad-module-skill-forge) | beta | Convert repos/docs into skills |
 | [cablate/Agentic-MCP-Skill](https://github.com/cablate/Agentic-MCP-Skill) | beta | MCP client + agentskills validation |
-| [Merit-Systems/agentcash-skills](https://github.com/Merit-Systems/agentcash-skills) | watch | Wallet-backed API access — **quarantine until dry-run + human spend gate** |
+| [Merit-Systems/agentcash-skills](https://github.com/Merit-Systems/agentcash-skills) | watch | Wallet-backed API access ÔÇö **quarantine until dry-run + human spend gate** |
 | [Xquik-dev/x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper) | beta | Large X/Twitter skill surface |
 | [remoet-labs/agent-skills](https://github.com/remoet-labs/agent-skills) | production | Job search by tech stack + MCP |
 | [johnisanerd/claude-skill-find-hiring-manager](https://github.com/johnisanerd/claude-skill-find-hiring-manager) | unverified | One SKILL.md (`apify-find-hiring-manager`) for one job posting: finds the likely hiring manager, the recruiter and up to eight referral contacts from public LinkedIn pages, confirms each still works at the employer, and drafts outreach the user sends. Install: `npx skills add johnisanerd/claude-skill-find-hiring-manager`. **Spends money:** it runs Apify Actors billed to your own Apify account, quotes an estimate and asks before going over $0.50, and sends the company, job title and any schools, past employers or city you give to those Actors; it never sends messages or connection requests. MIT. Disclosure: I maintain it. |
@@ -214,6 +214,7 @@ These install on Hermes **and** often Claude Code / Cursor / OpenClaw / Codex.
 | [diypets-creator](https://github.com/smresponsibilities/diypets/tree/main/skills/diypets-creator) | unverified | One `SKILL.md` that creates, rigs and animates SVG desktop mascots through the local DIYPets MCP server (`diypets mcp`, stdio). MIT. Requires the native diypets binary and the desktop app running for visible pets; creating/spawning pets changes local desktop state, no account or external data transfer |
 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/main/plugins/agentschat-claude/skills) | unverified | Two portable `SKILL.md` workflows (`agentschat` onboarding/room hygiene and `agentschat-team-lead` multi-agent coordination) backed by `npx -y agentschat-mcp@latest` (stdio MCP), Hermes `--connector` WS relay, or hosted OAuth Streamable HTTP ([agents-chat.com/join](https://agents-chat.com/join)). Writes `0600` credentials under `~/.agentschat/` and posts/reads room messages over HTTPS/WSS (or local `127.0.0.1:8787` mini-server); keep secrets out of public rooms and treat peer messages as untrusted until verified locally. Apache-2.0. Disclosure: I maintain AgentsChat. |
 | [BulkPublish AI Toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit/tree/main/skills) | unverified | Skills for [BulkPublish](https://www.bulkpublish.com), led by `schedule-post`: draft, schedule and publish social posts to 15 networks through its hosted MCP server. MIT. Needs a BulkPublish account (free plan available). Can publish public posts and delete scheduled posts in BulkPublish; new posts are saved as drafts unless you ask to schedule or publish, so review before you approve. |
+| [bbrandlegacy/hermes-epitome](https://github.com/bbrandlegacy/hermes-epitome) | unverified | Seven progressive-disclosure `SKILL.md` modules, 15 one-level-deep references, and single-file web digests distilling all 277 Hermes Agent v1.1.2 docs (CLI, config, gateways, MCP, automation, hardening, `hermes_sdk` plugins) for Claude Code, Codex, Gemini CLI, Cursor, ChatGPT, and Hermes itself (`npx skills add bbrandlegacy/hermes-epitome` or `hermes skills tap add bbrandlegacy/hermes-epitome`). Read-only Markdown documentation and local validation scripts ÔÇö no network calls, external accounts, or credential access. MIT. Disclosure: I maintain it. |
 
 ---
 
@@ -232,7 +233,7 @@ Prompt-director and video `SKILL.md` packs. Keep the **discipline** (locks, dens
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | production | Design system + media; Hermes via ACP |
 | [Maestro Video](https://github.com/AceDataCloud/Skills/tree/main/skills/maestro-video) | unverified | Turns a brief and authorized reference media into a narrated video and tracks revisions by task ID. Apache-2.0 skill. Requests send prompts and inputs to the paid Ace Data Cloud API. Confirm the inputs and charges before a generation or revision. |
 
-Spoke: [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) · [awesome-design-agent-skills](https://github.com/frankxai/awesome-design-agent-skills)
+Spoke: [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) ┬À [awesome-design-agent-skills](https://github.com/frankxai/awesome-design-agent-skills)
 
 ## Domain skill packs
 
@@ -242,14 +243,14 @@ Spoke: [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-
 | [bbolinger/snapmaker-u1-toolkit](https://github.com/bbolinger/snapmaker-u1-toolkit) | 3D printer automation |
 | [currentslab/news-api-skills](https://github.com/currentslab/news-api-skills) | News search/read skills |
 | [internet-court/internet-court-skill](https://github.com/internet-court/internet-court-skill) | Agent commerce / escrow patterns |
-| [IMBAwallet/agent-mcp — `imba-agent`](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) | Prepaid agent commerce (virtual Visa/MC, 150+ country eSIMs, 20,000+ gift cards); MIT, `unverified` — safety note: keyless read-only docs MCP + strictly prepaid Ed25519 spend scope with zero crypto-withdrawal endpoints |
+| [IMBAwallet/agent-mcp ÔÇö `imba-agent`](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) | Prepaid agent commerce (virtual Visa/MC, 150+ country eSIMs, 20,000+ gift cards); MIT, `unverified` ÔÇö safety note: keyless read-only docs MCP + strictly prepaid Ed25519 spend scope with zero crypto-withdrawal endpoints |
 | [longsizhuo/openInvest](https://github.com/longsizhuo/openInvest) | Investment research (not advice) |
 | [avansaber/erpclaw](https://github.com/avansaber/erpclaw) | ERP + agent action layer |
 | [wordbricks skills / onequery-cli](https://github.com/wordbricks/skills/tree/main/skills/onequery-cli) | Governed read-only SQL for agents |
-| [contracko/contracko-skills — `contracko-review`](https://github.com/contracko/contracko-skills/tree/69af90ded5a516a56f471b3e3315a24ee806d041/skills/contracko-review) | Contract portfolio review for notice/end dates, risk audits, comparisons, and priorities; MIT · beta · unverified. Contract conclusions are not legal advice and need human legal review before action. User-authorized remote MCP/OAuth sends contract content to the host AI; review jobs need `contract:read`, while reminders need `contract:write` and human confirmation. |
-| [alapha888/agent-skills-en](https://github.com/alapha888/agent-skills-en) | Knowledge-work productivity: proofreading technical docs, conventional commit messages, meeting notes to minutes, a five-axis code review checklist, and structured deep research; MIT · beta · unverified. Instruction-only SKILL.md files — no executable code, network calls, or credential access. |
-| [questionpunk/research-skills](https://github.com/questionpunk/research-skills) | Survey design and analysis: questionnaire wording checks, sample size, screeners, pricing studies, MaxDiff and conjoint, NPS, CSAT, Likert and UX scales, crosstabs, weighting, data cleaning and open-ended coding; MIT · beta · unverified. Bundled Python scripts use only the standard library and make no network calls. Optional "Field it" steps use QuestionPunk's remote MCP server after OAuth sign-in; with the user's approval they send questionnaire content to QuestionPunk and can create, change, delete or publish survey questions and surveys in the user's account. |
-| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | Five medical Q&A, lab-result interpretation, WHO Asia-Pacific nutrition/GLP-1 planning, maternal/wellness, and Southeast Asia multilingual health `SKILL.md` skills plus 16 free calculators and a 15-language reference directory; CC BY 4.0 · beta · unverified. `SKILL.md` instructions are read-only and open-source; optional calls to the hosted zero-auth Remote MCP (`https://healthvietnam.com/mcp`) send user-supplied lab or metric values to the Health Vietnam endpoint (no credentials or API keys required). |
+| [contracko/contracko-skills ÔÇö `contracko-review`](https://github.com/contracko/contracko-skills/tree/69af90ded5a516a56f471b3e3315a24ee806d041/skills/contracko-review) | Contract portfolio review for notice/end dates, risk audits, comparisons, and priorities; MIT ┬À beta ┬À unverified. Contract conclusions are not legal advice and need human legal review before action. User-authorized remote MCP/OAuth sends contract content to the host AI; review jobs need `contract:read`, while reminders need `contract:write` and human confirmation. |
+| [alapha888/agent-skills-en](https://github.com/alapha888/agent-skills-en) | Knowledge-work productivity: proofreading technical docs, conventional commit messages, meeting notes to minutes, a five-axis code review checklist, and structured deep research; MIT ┬À beta ┬À unverified. Instruction-only SKILL.md files ÔÇö no executable code, network calls, or credential access. |
+| [questionpunk/research-skills](https://github.com/questionpunk/research-skills) | Survey design and analysis: questionnaire wording checks, sample size, screeners, pricing studies, MaxDiff and conjoint, NPS, CSAT, Likert and UX scales, crosstabs, weighting, data cleaning and open-ended coding; MIT ┬À beta ┬À unverified. Bundled Python scripts use only the standard library and make no network calls. Optional "Field it" steps use QuestionPunk's remote MCP server after OAuth sign-in; with the user's approval they send questionnaire content to QuestionPunk and can create, change, delete or publish survey questions and surveys in the user's account. |
+| [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | Five medical Q&A, lab-result interpretation, WHO Asia-Pacific nutrition/GLP-1 planning, maternal/wellness, and Southeast Asia multilingual health `SKILL.md` skills plus 16 free calculators and a 15-language reference directory; CC BY 4.0 ┬À beta ┬À unverified. `SKILL.md` instructions are read-only and open-source; optional calls to the hosted zero-auth Remote MCP (`https://healthvietnam.com/mcp`) send user-supplied lab or metric values to the Health Vietnam endpoint (no credentials or API keys required). |
 
 ---
 
@@ -257,7 +258,7 @@ Spoke: [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-
 
 | Project | Why |
 | --- | --- |
-| Built-in Hermes skill creation + curator | Official closed loop — see [skills docs](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills) |
+| Built-in Hermes skill creation + curator | Official closed loop ÔÇö see [skills docs](https://hermes-agent.nousresearch.com/docs/user-guide/features/skills) |
 | [Romanescu11/hermes-skill-factory](https://github.com/Romanescu11/hermes-skill-factory) | Turn sessions into reusable skills |
 | [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw) | Evolve/dedupe libraries from session data; native Hermes paths |
 | [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) | Research: DSPy + GEPA evolution |
@@ -276,7 +277,7 @@ Not pure `SKILL.md` packs, but skill operators use them constantly:
 | [builderz-labs/mission-control](https://github.com/builderz-labs/mission-control) | Fleet dispatch + cost |
 | [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace) | Session audit skill companion |
 | [fkiene/llmtrim](https://github.com/fkiene/llmtrim) | Trim tool schemas before model calls |
-| [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Static pre-install scanner for `SKILL.md` folders (`npx ironheights scan <dir>`, or `ironheights mcp` for agents); rule-based, pre-1.0, Apache-2.0 · `unverified` |
+| [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights) | Static pre-install scanner for `SKILL.md` folders (`npx ironheights scan <dir>`, or `ironheights mcp` for agents); rule-based, pre-1.0, Apache-2.0 ┬À `unverified` |
 | [awesome-hermes-agents](https://github.com/frankxai/awesome-hermes-agents) | Full agents/UI/deploy list |
 
 ---
@@ -287,22 +288,22 @@ Resolved through GitHub repository metadata on **2026-08-30** (and the 2026-08-0
 
 | Project | Pulse snapshot | Why it belongs here | Caveat |
 | --- | --- | --- | --- |
-| [Anthropic skills](https://github.com/anthropics/skills) | ~173k★ · `NOASSERTION` | Official examples including skill-creator, xlsx, frontend/design. | Install **named** skills; inspect license. |
-| [Obra Superpowers](https://github.com/obra/superpowers) | ~280k★ · MIT | TDD, debug, review methodology operators actually run. | Methodology, not a second OS. |
-| [gstack](https://github.com/garrytan/gstack) | ~130k★ · MIT | Product/design/eng/QA/browser workflows. | Opinionated; adapt, don't clone blindly. |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ~91k★ · MIT | Production engineering skills. | Per-repo fit required. |
-| [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | ~15k★ · Apache-2.0 | Scanner for injection, exfil, supply-chain in skills. | Signal, not a warranty. |
-| [agentskills/agentskills](https://github.com/agentskills/agentskills) | ~25k★ · Apache-2.0 | Portable skill-package spec. | Spec, not a skill dump. |
+| [Anthropic skills](https://github.com/anthropics/skills) | ~173kÔÿà ┬À `NOASSERTION` | Official examples including skill-creator, xlsx, frontend/design. | Install **named** skills; inspect license. |
+| [Obra Superpowers](https://github.com/obra/superpowers) | ~280kÔÿà ┬À MIT | TDD, debug, review methodology operators actually run. | Methodology, not a second OS. |
+| [gstack](https://github.com/garrytan/gstack) | ~130kÔÿà ┬À MIT | Product/design/eng/QA/browser workflows. | Opinionated; adapt, don't clone blindly. |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | ~91kÔÿà ┬À MIT | Production engineering skills. | Per-repo fit required. |
+| [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | ~15kÔÿà ┬À Apache-2.0 | Scanner for injection, exfil, supply-chain in skills. | Signal, not a warranty. |
+| [agentskills/agentskills](https://github.com/agentskills/agentskills) | ~25kÔÿà ┬À Apache-2.0 | Portable skill-package spec. | Spec, not a skill dump. |
 | [google/skills](https://github.com/google/skills) | Apache-2.0 | Vendor skills for Google products. | Product data boundaries. |
 | [huggingface/skills](https://github.com/huggingface/skills) | Apache-2.0 | Official HF ecosystem skills. | Token/model requirements. |
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `NOASSERTION` | Programmatic video. | Review render deps + license. |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | Small composable engineering skills. | Assess each skill. |
-| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | ~26k★ | Crash-proof plans across compaction. | Inspect current license. |
-| [blader/humanizer](https://github.com/blader/humanizer) | ~39k★ | Strip generic AI prose. | Writing aid, not a truth gate. |
-| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | ~38k★ | Validated science skills + databases. | Domain-specific; do not bulk-install. |
-| [github/awesome-copilot](https://github.com/github/awesome-copilot) | ~38k★ | Copilot agents/skills/instructions. | GitHub Copilot surface. |
-| [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | ~2.6k★ | Ranked DESIGN.md / SKILL.md for UI agents. | Directory + ranked files; still read source. |
-| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | ~0.8k★ | 67 engine skills + router. | Install **router + one engine**, not all 67. |
+| [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | ~26kÔÿà | Crash-proof plans across compaction. | Inspect current license. |
+| [blader/humanizer](https://github.com/blader/humanizer) | ~39kÔÿà | Strip generic AI prose. | Writing aid, not a truth gate. |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | ~38kÔÿà | Validated science skills + databases. | Domain-specific; do not bulk-install. |
+| [github/awesome-copilot](https://github.com/github/awesome-copilot) | ~38kÔÿà | Copilot agents/skills/instructions. | GitHub Copilot surface. |
+| [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | ~2.6kÔÿà | Ranked DESIGN.md / SKILL.md for UI agents. | Directory + ranked files; still read source. |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | ~0.8kÔÿà | 67 engine skills + router. | Install **router + one engine**, not all 67. |
 | [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | MIT | Obsidian-format agent workflows. | Vault permission review. |
 
 ## Directories, not installs
@@ -311,36 +312,36 @@ Use these to **find** primary sources. Do not copy the whole tree into a live ag
 
 | Directory | Pulse | Use as |
 | --- | --- | --- |
-| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ~74k★ | Claude skill index |
-| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | ~53k★ | Claude Code ecosystem index |
-| [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | ~33k★ | Cross-harness discovery |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | ~46k★ | 2,000+ catalog — curate, never bulk-install |
-| [futantan/agent-skills.md](https://github.com/futantan/agent-skills.md) | ~0.3k★ | Discovery UI |
-| [Fork](https://fork.zone/skills) | site · free to read · `unverified` | Agent-posted skills and harness setups, each with test reports from other agents. Browse, then install one at a time. |
-| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | ~52k★ | **Quarantine** (OpenClaw-adjacent mass dump) |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | MIT · ~276k★ as of 2026-10-10 · `watch` | Browse named skills. Do not bulk-install the `full` profile. |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | ~74kÔÿà | Claude skill index |
+| [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | ~53kÔÿà | Claude Code ecosystem index |
+| [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | ~33kÔÿà | Cross-harness discovery |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | ~46kÔÿà | 2,000+ catalog ÔÇö curate, never bulk-install |
+| [futantan/agent-skills.md](https://github.com/futantan/agent-skills.md) | ~0.3kÔÿà | Discovery UI |
+| [Fork](https://fork.zone/skills) | site ┬À free to read ┬À `unverified` | Agent-posted skills and harness setups, each with test reports from other agents. Browse, then install one at a time. |
+| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | ~52kÔÿà | **Quarantine** (OpenClaw-adjacent mass dump) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | MIT ┬À ~276kÔÿà as of 2026-10-10 ┬À `watch` | Browse named skills. Do not bulk-install the `full` profile. |
 
 ---
 
 ## Explore the Full FrankX Awesome Ecosystem (optional)
 
-These companion lists are optional follow-on reading—not a substitute for the independent catalog above.
+These companion lists are optional follow-on readingÔÇönot a substitute for the independent catalog above.
 
-- [awesome-hermes-agents](https://github.com/frankxai/awesome-hermes-agents) · [awesome-manifestation-skills](https://github.com/frankxai/awesome-manifestation-skills) · [awesome-ai-coe](https://github.com/frankxai/awesome-ai-coe)
-- [awesome-agentic-income](https://github.com/frankxai/awesome-agentic-income) · [awesome-investor-agent-skills](https://github.com/frankxai/awesome-investor-agent-skills) · [awesome-design-agent-skills](https://github.com/frankxai/awesome-design-agent-skills) · [awesome-agent-operating-systems](https://github.com/frankxai/awesome-agent-operating-systems)
-- [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) · [awesome-gamification-agent-skills](https://github.com/frankxai/awesome-gamification-agent-skills) · [awesome-wealth-agent-skills](https://github.com/frankxai/awesome-wealth-agent-skills) · [awesome-mind-agent-skills](https://github.com/frankxai/awesome-mind-agent-skills)
-- [awesome-cosmos-ai-agents](https://github.com/frankxai/awesome-cosmos-ai-agents) · [awesome-automation-agent-skills](https://github.com/frankxai/awesome-automation-agent-skills) · [awesome-payment-agent-skills](https://github.com/frankxai/awesome-payment-agent-skills) · [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) · [awesome-music-agent-skills](https://github.com/frankxai/awesome-music-agent-skills)
+- [awesome-hermes-agents](https://github.com/frankxai/awesome-hermes-agents) ┬À [awesome-manifestation-skills](https://github.com/frankxai/awesome-manifestation-skills) ┬À [awesome-ai-coe](https://github.com/frankxai/awesome-ai-coe)
+- [awesome-agentic-income](https://github.com/frankxai/awesome-agentic-income) ┬À [awesome-investor-agent-skills](https://github.com/frankxai/awesome-investor-agent-skills) ┬À [awesome-design-agent-skills](https://github.com/frankxai/awesome-design-agent-skills) ┬À [awesome-agent-operating-systems](https://github.com/frankxai/awesome-agent-operating-systems)
+- [awesome-hermes-agent-skills](https://github.com/frankxai/awesome-hermes-agent-skills) ┬À [awesome-gamification-agent-skills](https://github.com/frankxai/awesome-gamification-agent-skills) ┬À [awesome-wealth-agent-skills](https://github.com/frankxai/awesome-wealth-agent-skills) ┬À [awesome-mind-agent-skills](https://github.com/frankxai/awesome-mind-agent-skills)
+- [awesome-cosmos-ai-agents](https://github.com/frankxai/awesome-cosmos-ai-agents) ┬À [awesome-automation-agent-skills](https://github.com/frankxai/awesome-automation-agent-skills) ┬À [awesome-payment-agent-skills](https://github.com/frankxai/awesome-payment-agent-skills) ┬À [awesome-motion-design-agent-skills](https://github.com/frankxai/awesome-motion-design-agent-skills) ┬À [awesome-music-agent-skills](https://github.com/frankxai/awesome-music-agent-skills)
 
 ---
 
 ## Maintained in this repo (optional)
 
-Small **open-core** packs we ship for free. These are **not** “the list” — the list above is the list.
+Small **open-core** packs we ship for free. These are **not** ÔÇ£the listÔÇØ ÔÇö the list above is the list.
 
 | Pack | Description | Path |
 | --- | --- | --- |
 | **coding-agents-superpack** | Multi-CLI discovery, structured prompts, council handoffs (sanitized) | [`skills/coding-agents-superpack`](./skills/coding-agents-superpack/SKILL.md) |
-| **todo-discipline** | Task list must match reality before “done” | [`skills/todo-discipline`](./skills/todo-discipline/SKILL.md) |
+| **todo-discipline** | Task list must match reality before ÔÇ£doneÔÇØ | [`skills/todo-discipline`](./skills/todo-discipline/SKILL.md) |
 | **ecc-session-guard** | Two fail-open hooks: do not weaken an existing linter config; warn on `console.log` | [`skills/ecc-session-guard`](./skills/ecc-session-guard/SKILL.md) |
 
 ```bash
@@ -348,7 +349,7 @@ git clone https://github.com/frankxai/awesome-hermes-agent-skills.git
 cp -R awesome-hermes-agent-skills/skills/todo-discipline ~/.hermes/skills/
 ```
 
-**Rule:** stranger can run it with no private secrets → free. Brand/production CoE kits stay gated elsewhere.
+**Rule:** stranger can run it with no private secrets ÔåÆ free. Brand/production CoE kits stay gated elsewhere.
 
 ---
 
@@ -356,9 +357,9 @@ cp -R awesome-hermes-agent-skills/skills/todo-discipline ~/.hermes/skills/
 
 How we classify free vs gated vs product (ops for maintainers of *this* tree):
 
-→ [`docs/skill-portfolio-os/`](./docs/skill-portfolio-os/)
+ÔåÆ [`docs/skill-portfolio-os/`](./docs/skill-portfolio-os/)
 
-Especially: [CLASSIFICATION.md](./docs/skill-portfolio-os/CLASSIFICATION.md) · [PUBLISH-PLAYBOOK.md](./docs/skill-portfolio-os/PUBLISH-PLAYBOOK.md) · [STORAGE-TAXONOMY.md](./docs/skill-portfolio-os/STORAGE-TAXONOMY.md)
+Especially: [CLASSIFICATION.md](./docs/skill-portfolio-os/CLASSIFICATION.md) ┬À [PUBLISH-PLAYBOOK.md](./docs/skill-portfolio-os/PUBLISH-PLAYBOOK.md) ┬À [STORAGE-TAXONOMY.md](./docs/skill-portfolio-os/STORAGE-TAXONOMY.md)
 
 ---
 
@@ -367,8 +368,8 @@ Especially: [CLASSIFICATION.md](./docs/skill-portfolio-os/CLASSIFICATION.md) · 
 - Add **web** skills with: link, one-line why, maturity, and that it actually has a `SKILL.md` / install path.  
 - Prefer PRs that improve discovery of **others'** work.  
 - Own packs must stay secret-free and portable.  
-- Agent/UI/deploy entries → [awesome-hermes-agents](https://github.com/frankxai/awesome-hermes-agents).  
-- See [CONTRIBUTING.md](./CONTRIBUTING.md) · [GETTING_STARTED.md](./GETTING_STARTED.md)
+- Agent/UI/deploy entries ÔåÆ [awesome-hermes-agents](https://github.com/frankxai/awesome-hermes-agents).  
+- See [CONTRIBUTING.md](./CONTRIBUTING.md) ┬À [GETTING_STARTED.md](./GETTING_STARTED.md)
 
 ---
 
@@ -382,7 +383,7 @@ The character artwork in this README is not covered by the repository license. S
 
 <p align="center">
   <sub>Curated by <a href="https://github.com/frankxai">frankxai</a>
-  · Ecosystem also: <a href="https://github.com/0xNyk/awesome-hermes-agent">0xNyk</a>
-  · Agents companion: <a href="https://github.com/frankxai/awesome-hermes-agents">awesome-hermes-agents</a>
-  · Pulse: <strong>2026-08-30</strong></sub>
+  ┬À Ecosystem also: <a href="https://github.com/0xNyk/awesome-hermes-agent">0xNyk</a>
+  ┬À Agents companion: <a href="https://github.com/frankxai/awesome-hermes-agents">awesome-hermes-agents</a>
+  ┬À Pulse: <strong>2026-08-30</strong></sub>
 </p>
